@@ -1,38 +1,24 @@
-<p align="center">
-  <img src="assets/softwild-banner-minimal.svg" alt="Soft Wild — assinatura tipográfica em fundo branco" width="100%" />
-</p>
+# Go Wild
 
-<p align="center"><strong><a href="https://softwildbr.github.io/softwildbr/">✳ Explorar o laboratório da Soft Wild — projetos, pesquisas e agentes ↗</a></strong></p>
+**Go Wild é a marca-mãe de uma rede voltada à descoberta de destinos de natureza, ecoturismo e aventura. Debaixo dela cabem plataformas de descoberta, projetos digitais, experiências híbridas e hardware de campo. IA, sensores e Raspberry Pi são ferramentas para problemas reais, não requisitos para todo projeto.**
 
-
-
-<h2 align="center">Se for pra fazer mais do mesmo, agente nem faz.</h2>
-
-<p align="center"><strong>Software · Hardware · IA · Design · Outras invenções.</strong></p>
-
-<p align="center">
-  <a href="#manifesto">Manifesto</a> ·
-  <a href="#sinais-do-futuro">Sinais do futuro</a> ·
-  <a href="#o-que-investigamos">Pesquisa</a> ·
-  <a href="#coisas-que-estamos-construindo">Produtos</a> ·
-  <a href="#novidades-da-semana">Novidades</a> ·
-  <a href="#pesquisa-em-andamento">Progresso</a> ·
-  <a href="#a-gente-e-os-agentes">Time</a>
-</p>
-
-<p align="center"><sub>Experimentos nas fronteiras entre pessoas, máquinas e cultura.</sub></p>
-
----
+Projetos e plataformas têm identidades próprias. Go Wild não é o nome de um aplicativo único nem o anúncio de uma plataforma já lançada.
 
 ## Manifesto
 
-> **O óbvio já tem gente demais fazendo.**
+> O óbvio já tem gente demais fazendo.
 
-A gente pesquisa, desmonta, combina e testa. Um produto pode começar em software, encontrar um circuito, ganhar forma numa impressora 3D ou simplesmente inventar outro jeito de usar algo que já existia. Algumas criações resolvem problemas. Outras divertem ou surpreendem. E algumas simplesmente merecem existir.
+Natureza não é cenário pra tecnologia. É onde a ideia tem que funcionar.
 
-A tecnologia deveria ampliar a imaginação — não reduzir o futuro a uma cópia melhor acabada do presente.
+A gente pesquisa, combina e testa. Às vezes é um jeito melhor de descobrir uma caverna. Às vezes é um dispositivo que continua útil quando o sinal some. Às vezes a melhor ferramenta é a história de quem conhece o lugar.
+
+A tecnologia tem que aproximar a gente do mundo real, não virar mais uma coisa entre a gente e ele.
 
 > Experimentar exige coragem. Entregar exige cuidado.
+
+## Acervo SoftWild
+
+As seções abaixo registram a fase anterior. Pesquisas, protótipos e produtos citados aqui não foram automaticamente renomeados nem incorporados à Go Wild. A [vitrine anterior](https://softwildbr.github.io/softwildbr/) permanece como referência durante a transição.
 
 ## Sinais do futuro
 
