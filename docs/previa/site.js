@@ -28,10 +28,12 @@ const slides = [
   ['bancada', 'Na bancada', 'Müller trabalha no computador ao lado de uma janela na oficina.'],
   ['estrada', 'Na estrada', 'Gerly ao volante, com uma estrada de terra ao fundo.']
 ]
+photo.addEventListener('load', () => picture.classList.remove('trocando'))
 let current = 0
 function showPhoto(step) {
   current = (current + step + slides.length) % slides.length
   const [file, caption, description] = slides[current]
+  picture.classList.add('trocando')
   picture.parentElement.dataset.photo = file
   picture.querySelector('source').srcset = './media/' + file + '-v.webp'
   photo.src = './media/' + file + '-h.webp'
