@@ -25,6 +25,8 @@
   <link rel="preload" as="font" type="font/woff2" href="./media/sans-700.woff2" crossorigin>
   <link rel="stylesheet" href="./site.css">
   <script defer src="./site.js"></script>
+  <link rel="stylesheet" href="./pesquisa.css">
+  <script type="module" src="./pesquisa.js"></script>
 </head>
 <body>
   <a class="skip" href="#projetos">Pular para os projetos</a>
@@ -67,7 +69,8 @@
       <div class="project-intro">
         <div class="label">01 &nbsp; / &nbsp; Projetos</div>
         <h2>Da trilha<br>à bancada<span>.</span></h2>
-        <p>De uma estrada de chão a uma câmera na mão de quem mora aqui. Abra cada ficha pra ver o que a gente anda inventando no Cerrado.</p>
+        <p>De uma estrada de chão a uma câmera na mão de quem mora aqui. Abra uma ficha pra testar uma ideia, ver o código da amostra e conhecer o repositório de referência.</p>
+        <a class="collection" href="https://github.com/gowildbr/softwildbr/tree/main/docs/previa/amostras">11 amostras no GitHub <span aria-hidden="true">↗</span></a>
         <img class="tag" loading="lazy" src="./media/etiqueta.svg" alt="" width="148" height="224">
       </div>
       <div class="list">
@@ -77,6 +80,23 @@
             <p>Estamos usando inteligência artificial pra convencer você a sair de perto dela.</p>
             <p>Uma plataforma de descobertas que transforma conversas em expedições, conecta gente curiosa a quem conhece o território e apresenta lugares que você nem sabia que existiam.</p>
             <p>Inclusive alguns onde a internet não funciona.</p>
+            <section class="sample" aria-labelledby="tema-1">
+              <div class="sample-label">Amostra técnica · Dados fictícios</div>
+              <h4 id="tema-1">Busca por interesse</h4>
+              <p>O que muda se você buscar “trilha” e depois “trilha água”? A busca ignora acentos e exige que todos os termos apareçam no nome ou nas tags.</p>
+              <div class="trial" hidden>
+                <label for="entrada-1">Palavras da busca</label>
+                <input id="entrada-1" type="text" value="trilha" autocomplete="off" spellcheck="false" maxlength="60">
+                <output for="entrada-1">Trilha da Laje · Poço do Cipó</output>
+              </div>
+              <div class="example">Palavras da busca · trilha<br>Trilha da Laje · Poço do Cipó</div>
+              <a class="source" href="https://github.com/gowildbr/softwildbr/blob/main/docs/previa/amostras/bora.js">Código da amostra <span aria-hidden="true">↗</span></a>
+              <div class="reference">
+                <div class="sample-label">Referência externa</div>
+                <a href="https://github.com/krisk/Fuse">krisk/Fuse <span aria-hidden="true">↗</span></a>
+                <div>Busca aproximada em JavaScript</div>
+              </div>
+            </section>
           </div>
         </details>
         <details name="fichas" id="projeto-2">
@@ -85,6 +105,23 @@
             <p>Talvez seja esse o problema.</p>
             <p>Uma plataforma colaborativa onde quem acabou de passar conta pra quem tá vindo como anda a estrada. Pontes quebradas, atoleiros, árvores caídas, gado na pista e outras pequenas divergências entre o mapa e a realidade.</p>
             <p>Porque dizer que passa é fácil. A pergunta é se passa de Celta.</p>
+            <section class="sample" aria-labelledby="tema-2">
+              <div class="sample-label">Amostra técnica · Dados fictícios</div>
+              <h4 id="tema-2">Validade de um relato</h4>
+              <p>Um motorista avisou que tem um atoleiro. Neste teste o alerta expira depois de 12 horas.</p>
+              <div class="trial" hidden>
+                <label for="entrada-2">Tempo desde o aviso</label>
+                <select id="entrada-2"><option value="2">2 horas</option><option value="11">11 horas</option><option value="12">12 horas</option><option value="24">24 horas</option></select>
+                <output for="entrada-2">Relato de atoleiro visível por mais 10 h.</output>
+              </div>
+              <div class="example">Tempo desde o aviso · 2 horas<br>Relato de atoleiro visível por mais 10 h.</div>
+              <a class="source" href="https://github.com/gowildbr/softwildbr/blob/main/docs/previa/amostras/estrada.js">Código da amostra <span aria-hidden="true">↗</span></a>
+              <div class="reference">
+                <div class="sample-label">Referência externa</div>
+                <a href="https://github.com/ushahidi/platform">ushahidi/platform <span aria-hidden="true">↗</span></a>
+                <div>Coleta de relatos em mapas</div>
+              </div>
+            </section>
           </div>
         </details>
         <details name="fichas" id="projeto-3">
@@ -94,6 +131,23 @@
             <p>Ela quer saber o que tem depois da curva. O Fusca quer saber se é subida.</p>
             <p>Uma série de expedições pelos Paraísos do Cerrado, atrás de lugares, histórias e gente que nenhum algoritmo saberia recomendar.</p>
             <p>Se o Fusca chegar, a gente grava. Se não chegar, também.</p>
+            <section class="sample" aria-labelledby="tema-3">
+              <div class="sample-label">Amostra técnica · Dados fictícios</div>
+              <h4 id="tema-3">Onde foi gravada a cena?</h4>
+              <p>A câmera e o GPS saíram juntos. Cruze o horário da filmagem com o registro mais próximo da trilha, feito a cada dez minutos.</p>
+              <div class="trial" hidden>
+                <label for="entrada-3">Tempo de viagem na filmagem</label>
+                <select id="entrada-3"><option value="630">10 min 30 s</option><option value="1100">18 min 20 s</option><option value="1800">30 min</option></select>
+                <output for="entrada-3">Ponto mais próximo no tempo · km 4 · diferença de 30 s.</output>
+              </div>
+              <div class="example">Tempo de viagem na filmagem · 10 min 30 s<br>Ponto mais próximo no tempo · km 4 · diferença de 30 s.</div>
+              <a class="source" href="https://github.com/gowildbr/softwildbr/blob/main/docs/previa/amostras/pequizinho.js">Código da amostra <span aria-hidden="true">↗</span></a>
+              <div class="reference">
+                <div class="sample-label">Referência externa</div>
+                <a href="https://github.com/tkrajina/gpxpy">tkrajina/gpxpy <span aria-hidden="true">↗</span></a>
+                <div>Leitura de trilhas GPX em Python</div>
+              </div>
+            </section>
           </div>
         </details>
         <details name="fichas" id="projeto-4">
@@ -103,6 +157,23 @@
             <p>Todo mês, de uma a três criações exclusivas, personalizadas e em edição limitada. Cada uma delas dá direito a uma experiência no lugar que inspirou sua criação.</p>
             <p>Acabou o mês ou acabou o lote, já era.</p>
             <p>Você compra a lembrança primeiro. A história vem depois.</p>
+            <section class="sample" aria-labelledby="tema-4">
+              <div class="sample-label">Amostra técnica · Dados fictícios</div>
+              <h4 id="tema-4">Um objeto, uma visita</h4>
+              <p>Uma caneca dá direito a uma visita à oficina. Teste CAN-01, CAN-02 ou um código de fora do lote.</p>
+              <div class="trial" hidden>
+                <label for="entrada-4">Código do vale</label>
+                <input id="entrada-4" type="text" value="CAN-01" autocomplete="off" spellcheck="false" maxlength="60">
+                <output for="entrada-4">Vale disponível para uma visita à oficina de cerâmica.</output>
+              </div>
+              <div class="example">Código do vale · CAN-01<br>Vale disponível para uma visita à oficina de cerâmica.</div>
+              <a class="source" href="https://github.com/gowildbr/softwildbr/blob/main/docs/previa/amostras/lembranca.js">Código da amostra <span aria-hidden="true">↗</span></a>
+              <div class="reference">
+                <div class="sample-label">Referência externa</div>
+                <a href="https://github.com/pretix/pretix">pretix/pretix <span aria-hidden="true">↗</span></a>
+                <div>Emissão e controle de ingressos</div>
+              </div>
+            </section>
           </div>
         </details>
         <details name="fichas" id="projeto-5">
@@ -112,6 +183,23 @@
             <p>Na volta, picolé de cagaita ou de coco azedinho.</p>
             <p>A ideia é guardar as frutas na safra pra fazer picolé no meio da seca.</p>
             <p>Justo quando dá mais vontade.</p>
+            <section class="sample" aria-labelledby="tema-5">
+              <div class="sample-label">Amostra técnica · Dados fictícios</div>
+              <h4 id="tema-5">Rendimento de um lote</h4>
+              <p>Quantos picolés de 80 g saem de um lote de polpa? A conta separa as unidades inteiras e o saldo do lote.</p>
+              <div class="trial" hidden>
+                <label for="entrada-5">Polpa disponível</label>
+                <select id="entrada-5"><option value="1000">1 kg</option><option value="1500">1,5 kg</option><option value="2000">2 kg</option><option value="5000">5 kg</option></select>
+                <output for="entrada-5">12 picolés de 80 g · 40 g de polpa restante.</output>
+              </div>
+              <div class="example">Polpa disponível · 1 kg<br>12 picolés de 80 g · 40 g de polpa restante.</div>
+              <a class="source" href="https://github.com/gowildbr/softwildbr/blob/main/docs/previa/amostras/farnel.js">Código da amostra <span aria-hidden="true">↗</span></a>
+              <div class="reference">
+                <div class="sample-label">Referência externa</div>
+                <a href="https://github.com/frappe/erpnext">frappe/erpnext <span aria-hidden="true">↗</span></a>
+                <div>Controle de estoque e produção</div>
+              </div>
+            </section>
           </div>
         </details>
         <details name="fichas" id="projeto-6">
@@ -121,6 +209,23 @@
             <p>Uma loja coletiva de comida, roupa e artesanato do Cerrado, com entrega pro Brasil inteiro.</p>
             <p>Botar o trabalho na vitrine é de graça.</p>
             <p>A loja só ganha quando quem faz também ganha.</p>
+            <section class="sample" aria-labelledby="tema-6">
+              <div class="sample-label">Amostra técnica · Dados fictícios</div>
+              <h4 id="tema-6">A história na etiqueta</h4>
+              <p>O código do lote aponta para um trecho da gravação de quem fez a peça. Veja a transcrição e o instante em que a fala começa.</p>
+              <div class="trial" hidden>
+                <label for="entrada-6">Etiqueta do produto</label>
+                <select id="entrada-6"><option value="DL-01">DL-01 · Doce de leite</option><option value="CE-02">CE-02 · Cerâmica</option><option value="TE-03">TE-03 · Tecido</option></select>
+                <output for="entrada-6">00:12 · “O ponto é quando a colher abre uma estrada no fundo do tacho.”</output>
+              </div>
+              <div class="example">Etiqueta do produto · DL-01 · Doce de leite<br>00:12 · “O ponto é quando a colher abre uma estrada no fundo do tacho.”</div>
+              <a class="source" href="https://github.com/gowildbr/softwildbr/blob/main/docs/previa/amostras/remetente.js">Código da amostra <span aria-hidden="true">↗</span></a>
+              <div class="reference">
+                <div class="sample-label">Referência externa</div>
+                <a href="https://github.com/goldfire/howler.js">goldfire/howler.js <span aria-hidden="true">↗</span></a>
+                <div>Reprodução de trechos de áudio na web</div>
+              </div>
+            </section>
           </div>
         </details>
         <details name="fichas" id="projeto-7">
@@ -129,6 +234,23 @@
             <p>A gente sabe. Marcou pras oito da noite mesmo assim.</p>
             <p>Tem dia que o rolê começa numa cachoeira e termina num boteco, provando uma pinga da região.</p>
             <p>A gente perguntou pro guia o que ele faz na folga. E se podia ir junto.</p>
+            <section class="sample" aria-labelledby="tema-7">
+              <div class="sample-label">Amostra técnica · Dados fictícios</div>
+              <h4 id="tema-7">O que cabe antes da volta?</h4>
+              <p>Pra cada opção, a conta inclui a ida, o tempo no lugar e a volta. Mude o intervalo pra ver quais passeios entram no sorteio.</p>
+              <div class="trial" hidden>
+                <label for="entrada-7">Tempo disponível</label>
+                <select id="entrada-7"><option value="90">1 h 30 min</option><option value="30">30 min</option><option value="60">1 hora</option><option value="180">3 horas</option></select>
+                <output for="entrada-7">Praça (50 min) · Mirante (85 min)</output>
+              </div>
+              <div class="example">Tempo disponível · 1 h 30 min<br>Praça (50 min) · Mirante (85 min)</div>
+              <a class="source" href="https://github.com/gowildbr/softwildbr/blob/main/docs/previa/amostras/role.js">Código da amostra <span aria-hidden="true">↗</span></a>
+              <div class="reference">
+                <div class="sample-label">Referência externa</div>
+                <a href="https://github.com/graphhopper/graphhopper">graphhopper/graphhopper <span aria-hidden="true">↗</span></a>
+                <div>Cálculo de rotas com OpenStreetMap</div>
+              </div>
+            </section>
           </div>
         </details>
         <details name="fichas" id="projeto-8">
@@ -137,6 +259,23 @@
             <p>Antes de sair, a gente pergunta pra quem mora nas veredas o que tá maduro.</p>
             <p>Tem dia que a caminhada para num pé de cagaita. Tem dia que vai até a cozinha de quem faz doce de buriti.</p>
             <p>A mesma trilha, dois meses depois, tem outro gosto.</p>
+            <section class="sample" aria-labelledby="tema-8">
+              <div class="sample-label">Amostra técnica · Dados fictícios</div>
+              <h4 id="tema-8">Safra e dia de visita</h4>
+              <p>Uma parada só entra no roteiro quando tem fruta madura e alguém disponível pra receber o grupo.</p>
+              <div class="trial" hidden>
+                <label for="entrada-8">Dia da visita</label>
+                <select id="entrada-8"><option value="sabado">Sábado</option><option value="domingo">Domingo</option><option value="segunda">Segunda-feira</option></select>
+                <output for="entrada-8">Pomar do vale</output>
+              </div>
+              <div class="example">Dia da visita · Sábado<br>Pomar do vale</div>
+              <a class="source" href="https://github.com/gowildbr/softwildbr/blob/main/docs/previa/amostras/veredas.js">Código da amostra <span aria-hidden="true">↗</span></a>
+              <div class="reference">
+                <div class="sample-label">Referência externa</div>
+                <a href="https://github.com/inaturalist/inaturalist">inaturalist/inaturalist <span aria-hidden="true">↗</span></a>
+                <div>Registro de observações da natureza</div>
+              </div>
+            </section>
           </div>
         </details>
         <details name="fichas" id="projeto-9">
@@ -146,6 +285,23 @@
             <p>Antes que ele responda, alguém grita que os revoltosos chegaram. A praça inteira sai correndo. Você vira pra ele.</p>
             <p>— caraca, que que tá acontecendo?<br>— não, pô, cê tá dentro da apresentação</p>
             <p>Sua primeira fala foi “boa tarde”.</p>
+            <section class="sample" aria-labelledby="tema-9">
+              <div class="sample-label">Amostra técnica · Dados fictícios</div>
+              <h4 id="tema-9">Uma escolha muda a cena</h4>
+              <p>Na praça, o carteiro chama seu nome. O que você faz? Cada resposta aponta para uma cena do roteiro.</p>
+              <div class="trial" hidden>
+                <label for="entrada-9">Sua deixa</label>
+                <select id="entrada-9"><option value="carta">Pego a carta</option><option value="coreto">Corro pro coreto</option><option value="banco">Fico no banco</option></select>
+                <output for="entrada-9">Cena 02 · A carta tem seu nome. O carteiro quer saber quem mandou.</output>
+              </div>
+              <div class="example">Sua deixa · Pego a carta<br>Cena 02 · A carta tem seu nome. O carteiro quer saber quem mandou.</div>
+              <a class="source" href="https://github.com/gowildbr/softwildbr/blob/main/docs/previa/amostras/deixa.js">Código da amostra <span aria-hidden="true">↗</span></a>
+              <div class="reference">
+                <div class="sample-label">Referência externa</div>
+                <a href="https://github.com/inkle/ink">inkle/ink <span aria-hidden="true">↗</span></a>
+                <div>Roteiros com caminhos alternativos</div>
+              </div>
+            </section>
           </div>
         </details>
         <details name="fichas" id="projeto-10">
@@ -154,6 +310,23 @@
             <p>Uma série documental pelo Cerrado. A gente começa em Mambaí, voltando com os primeiros guias e moradores aos lugares onde o turismo da cidade começou.</p>
             <p>Quem abriu a picada? Quem fez a ponte? E quem volta lá quando a chuva leva a ponte embora?</p>
             <p>Dessa vez, a cachoeira fica em segundo plano.</p>
+            <section class="sample" aria-labelledby="tema-10">
+              <div class="sample-label">Amostra técnica · Dados fictícios</div>
+              <h4 id="tema-10">Índice da entrevista</h4>
+              <p>Em que ponto da conversa o guia fala da ponte? Escolha um instante pra localizar o capítulo e medir quanto tempo já passou desde o começo dele.</p>
+              <div class="trial" hidden>
+                <label for="entrada-10">Posição no áudio</label>
+                <select id="entrada-10"><option value="65">01 min 05 s</option><option value="20">00 min 20 s</option><option value="112">01 min 52 s</option><option value="135">02 min 15 s</option></select>
+                <output for="entrada-10">A abertura da picada · 19 s desde o início do capítulo.</output>
+              </div>
+              <div class="example">Posição no áudio · 01 min 05 s<br>A abertura da picada · 19 s desde o início do capítulo.</div>
+              <a class="source" href="https://github.com/gowildbr/softwildbr/blob/main/docs/previa/amostras/trilha.js">Código da amostra <span aria-hidden="true">↗</span></a>
+              <div class="reference">
+                <div class="sample-label">Referência externa</div>
+                <a href="https://github.com/bbc/peaks.js">bbc/peaks.js <span aria-hidden="true">↗</span></a>
+                <div>Marcação de trechos em ondas de áudio</div>
+              </div>
+            </section>
           </div>
         </details>
         <details name="fichas" id="projeto-11">
@@ -163,6 +336,23 @@
             <p>Parte do que essa turma produz também vai pro YouTube e pras redes da Go Wild e do Bora pra Goiás.</p>
             <p>Cada Reel e cada post têm cachê.</p>
             <p>Visibilidade a gente deixa pro mirante.</p>
+            <section class="sample" aria-labelledby="tema-11">
+              <div class="sample-label">Amostra técnica · Dados fictícios</div>
+              <h4 id="tema-11">Espaço pra dez câmeras</h4>
+              <p>Cada câmera vai gravar meia hora. Mude a taxa de bits pra estimar o espaço dos vídeos, considerando apenas a faixa de imagem.</p>
+              <div class="trial" hidden>
+                <label for="entrada-11">Taxa de vídeo por câmera</label>
+                <select id="entrada-11"><option value="20">20 Mb/s</option><option value="8">8 Mb/s</option><option value="50">50 Mb/s</option><option value="100">100 Mb/s</option></select>
+                <output for="entrada-11">45 GB de vídeo · 4,5 GB por câmera.</output>
+              </div>
+              <div class="example">Taxa de vídeo por câmera · 20 Mb/s<br>45 GB de vídeo · 4,5 GB por câmera.</div>
+              <a class="source" href="https://github.com/gowildbr/softwildbr/blob/main/docs/previa/amostras/cameras.js">Código da amostra <span aria-hidden="true">↗</span></a>
+              <div class="reference">
+                <div class="sample-label">Referência externa</div>
+                <a href="https://github.com/FFmpeg/FFmpeg">FFmpeg/FFmpeg <span aria-hidden="true">↗</span></a>
+                <div>Codificação e conversão de vídeo</div>
+              </div>
+            </section>
           </div>
         </details>
       </div>

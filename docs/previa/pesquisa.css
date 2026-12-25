@@ -1,0 +1,54 @@
+.list details { scroll-margin-top: 12px }
+.sample {
+  margin-top: 28px;
+  border-top: 2px solid var(--ink);
+  padding-top: 22px;
+  font-size: 16px;
+}
+.sample-label {
+  color: #883100;
+  font: 500 12px/1.5 Mono, monospace;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+.sample h4 {
+  margin: 9px 0;
+  font-size: clamp(22px, 1.8vw, 32px);
+  letter-spacing: -.035em;
+  line-height: 1.12;
+}
+.trial, .example {
+  margin: 18px 0 6px;
+  padding: clamp(14px, 1.35vw, 24px);
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 6px;
+}
+.sample label { display: block; margin-bottom: 8px; font-weight: 600 }
+.sample select, .sample input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px;
+  border: 0;
+  border-radius: 3px;
+  font: 400 16px/1.4 Plex, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+.sample :is(select, input):focus-visible { outline: 2px solid var(--orange); outline-offset: 3px }
+.sample output, .example { font: 500 14px/1.55 Mono, monospace }
+.sample output { display: block; margin-top: 15px }
+.sample output::before { content: "→ "; color: var(--orange) }
+.sample a { min-height: 44px; font-weight: 600; gap: .45em; text-decoration: underline; text-underline-offset: 4px }
+.sample a:hover { color: #883100 }
+.reference { border-top: 1px solid #19191944; margin-top: 12px; padding-top: 18px }
+.reference a { font: 500 clamp(13px, 1.05vw, 17px)/1.4 Mono, monospace; overflow-wrap:anywhere }
+.reference div:last-child { font-size: 15px }
+.collection {
+  margin-top: 14px;
+  min-height: 44px;
+  font: 500 15px/1.4 Mono, monospace;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.collection:hover { color: #883100 }
