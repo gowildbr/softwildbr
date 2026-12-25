@@ -1,16 +1,16 @@
 /* Cada camada transparente usa o tamanho e o recorte da foto original. */
 .hero picture {
-  --paisagem: url("./media/bordados/gruta-h.webp");
-  --retrato: url("./media/bordados/gruta-v.webp");
+  --paisagem: url("./media/bordados/gruta-h.webp?v=2");
+  --retrato: url("./media/bordados/gruta-v.webp?v=2");
   --posicao: 30% center;
 }
 .hero[data-photo="bancada"] picture {
-  --paisagem: url("./media/bordados/bancada-h.webp");
-  --retrato: url("./media/bordados/bancada-v.webp");
+  --paisagem: url("./media/bordados/bancada-h.webp?v=2");
+  --retrato: url("./media/bordados/bancada-v.webp?v=2");
 }
 .hero[data-photo="estrada"] picture {
-  --paisagem: url("./media/bordados/estrada-h.webp");
-  --retrato: url("./media/bordados/estrada-v.webp");
+  --paisagem: url("./media/bordados/estrada-h.webp?v=2");
+  --retrato: url("./media/bordados/estrada-v.webp?v=2");
 }
 @media (min-aspect-ratio: 801/1000) {
   .hero[data-photo="estrada"] picture { --posicao: 65% center }
