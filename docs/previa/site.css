@@ -177,3 +177,23 @@ footer a:last-child svg{transform:rotate(-90deg)}
   .hero{padding-bottom:88px}
   h1{font-size:7.7svh}
 }
+
+/* A altura volta a ser automática assim que a animação termina. */
+.list.moving { overflow-anchor:none }
+.list .fold[style] { overflow:clip }
+.list .fold[style] .copy { transform:translateY(var(--rise)) }
+.list details[data-closing] :is(.number,.plus) { color:inherit }
+.list details[data-closing] .plus:after { display:block }
+@media(prefers-reduced-motion:no-preference){
+  .list summary :is(.number,.plus) { transition:color .25s ease }
+  .list summary .plus:after {
+    transition:transform .34s cubic-bezier(.2,.8,.25,1);
+    display:block;
+  }
+  .list details[open]:not([data-closing]) .plus:after {
+    display:block;
+    transform:rotate(180deg);
+  }
+  .list summary img { transition:transform .43s cubic-bezier(.22,.9,.32,1.22) }
+  .list details[open]:not([data-closing]) summary img { transform:rotate(-6deg) scale(1.1) }
+}
