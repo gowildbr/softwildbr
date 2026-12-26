@@ -1,19 +1,19 @@
 # PastoZap · Retomar uma conversa
 
-Na [home da Go Wild](https://gowildbrasil.com/), “Lembrar neste navegador” começa desmarcado. O visitante pode habilitar a opção no início ou pelo menu de três pontos. Em um aparelho compartilhado, a orientação é deixar a opção desligada.
+Na [home da Go Wild](https://gowildbrasil.com/), a conversa continua automaticamente no mesmo navegador e endereço. No menu de três pontos, **Privacidade do rascunho** explica o que fica salvo. **Apagar e recomeçar** limpa a conversa e o rascunho deste navegador.
 
-## O que volta
+## Retomada
 
-- No mesmo navegador e endereço, o Bento recupera respostas, contato, opções selecionadas e a etapa da conversa. O rascunho vence após sete dias sem atualização. A página descarta dados expirados na leitura.
-- Desmarcar a opção remove o rascunho salvo e mantém a conversa atual na tela. “Apagar e recomeçar” também limpa a conversa. Um envio confirmado apaga o rascunho.
-- O primeiro nome informado aparece na saudação de volta às órbitas e no convite para contar o projeto. Sem nome, o texto original continua. Para corrigir, use “Voltar” ou edite o nome na revisão.
+- A partir da primeira escolha, a página registra o progresso, o nome informado e as respostas do projeto. Ao voltar às órbitas e no convite para contar o projeto, o Bento usa só o primeiro nome. Para corrigir, volte à pergunta ou edite o nome na revisão.
+- O prazo é de até um ano desde a última atividade no chat. Abrir a página ou ler o rascunho não renova esse prazo. O navegador pode apagar os dados antes. O armazenamento local não expira sozinho, então a página verifica e descarta rascunhos vencidos na leitura.
+- Rascunhos válidos da versão anterior migram sem renovar a data. A migração descarta o campo de contato e ignora dados vencidos. Se o armazenamento estiver indisponível, a conversa funciona enquanto a página estiver aberta.
 
-## Arquivos e envio
+## Privacidade e envio
 
-Gravações, fotos, vídeos e documentos ficam fora da memória do navegador. Se o rascunho tinha mídia, a revisão pede para gravar ou anexar de novo ou confirmar o que está visível. Não incluir senhas ou informações sensíveis no relato.
+O rascunho não contém o campo de WhatsApp ou e-mail, os arquivos, o áudio ou o aceite de envio. Evite incluir senhas, contatos ou informações sensíveis no texto livre. O chat omite respostas que identifica como privadas. Quem usa um aparelho compartilhado pode limpar os dados pelo menu.
 
-Retomar uma conversa não envia um pedido. O visitante revisa as respostas e autoriza o envio. A tentativa conserva o identificador do pedido para o serviço reconhecer repetições do mesmo conteúdo. O protocolo e o armazenamento privado dos pedidos seguem o fluxo existente.
+Ao retornar, preencha o contato novamente e confira se precisa gravar ou anexar arquivos de novo. Só uma confirmação explícita na revisão envia o pedido. A tentativa mantém o identificador usado pelo serviço para reconhecer repetições do mesmo conteúdo. O rascunho é apagado após a confirmação do servidor. O protocolo e a retenção dos pedidos enviados seguem inalterados.
 
-## Verificação da versão cbb4249d
+## Verificação da versão 442c41dc
 
-Testes em Chrome desktop e emulação móvel com dados fictícios. Recuperação após recarga, edição e limpeza, retorno às órbitas, armazenamento indisponível ou inválido, gravação com microfone simulado, PDF e confirmação explícita. Transcrição e envio interceptados no navegador para evitar a criação de contatos de teste. A versão anterior foi preservada.
+Testes em Chrome desktop e emulação móvel com dados fictícios. Os cenários incluem gravação automática, recarga, migração, expiração, nome, correção, limpeza, armazenamento indisponível, áudio e PDF. Transcrição e envio interceptados no navegador para evitar a criação de contatos de teste. Versão anterior preservada para reversão.
