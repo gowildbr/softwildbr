@@ -1,6 +1,6 @@
 # Go Wild
 
-[Site da Go Wild](https://gowildbrasil.io/) · [Versão anterior no GitHub Pages](https://gowildbr.github.io/softwildbr/) · [Perfil no GitHub](https://github.com/gowildbr)
+[Site da Go Wild](https://gowildbrasil.io/) · [Versão anterior no GitHub Pages](https://gowildbr.github.io/gowild-site/) · [Perfil no GitHub](https://github.com/gowildbr)
 
 Go Wild é a marca-mãe de projetos e tecnologias para descobrir e viver a natureza, o ecoturismo e a aventura. Reúne plataformas de descoberta, projetos digitais, experiências híbridas e hardware de campo. Não é uma plataforma única.
 
